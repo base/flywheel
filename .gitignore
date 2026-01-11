@@ -2,6 +2,7 @@
 *.iml
 *.tfstate*
 .terraform*
+.vscode/
 
 # Compiler files
 cache
